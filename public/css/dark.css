@@ -1,0 +1,311 @@
+body,
+.contenu,
+.home-content {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+nav,
+.contenu nav,
+.menu,
+.menu .logo {
+  background: #111827 !important;
+}
+
+nav,
+.contenu nav {
+  border-bottom: 1px solid #475569 !important;
+}
+
+.menu {
+  border-right: 1px solid #334155 !important;
+}
+
+.titre-page,
+.titre-zone i,
+nav .titre-zone span {
+  color: #f8fafc !important;
+}
+
+.menu .liens li a,
+.menu .liens li a .nom-lien,
+.menu .liens li a i {
+  color: #cbd5e1;
+}
+
+.menu .liens li a:hover {
+  background: #1e293b;
+}
+
+.menu .liens li a:hover .nom-lien,
+.menu .liens li a:hover i {
+  color: #10b981;
+}
+
+.menu .liens li a.active .nom-lien,
+.menu .liens li a.active i {
+  color: #ffffff;
+}
+
+.bloc-resume .mini-box,
+.boxes .mini-box,
+.boxes .top-sales,
+.content-panel,
+.filter-panel,
+.settings-card,
+.modal-card,
+.carte-article,
+.sale-card,
+.credit-card,
+.empty-panel,
+.page-fournisseur .carte-fournisseur,
+.sale-form,
+.sale-resume {
+  background: #111827 !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+  box-shadow: none !important;
+}
+
+.titre-carte,
+.number,
+.title,
+.credit-title,
+.transactions-title,
+.settings-card-header span,
+.settings-about-text,
+.theme-setting-text strong,
+.theme-setting-text p,
+.top-sales .title,
+.carte-article h3,
+.sale-card h3,
+.credit-top h3,
+.page-fournisseur .carte-fournisseur h3,
+h1,
+h2,
+h3,
+h4,
+label,
+table,
+th,
+td {
+  color: #f8fafc !important;
+}
+
+.home-content .mini-box .number,
+.home-content .mini-box .indicator,
+.home-content .mini-box .indicator span,
+.page-dashboard .bloc-resume .number,
+.page-vente .bloc-resume .number,
+.page-rapport .resume-rapport .number {
+  color: #f8fafc !important;
+}
+
+.carte-article p,
+.sale-card p,
+.credit-top p,
+.credit-total,
+.transaction-date span,
+.credit-empty,
+.empty-panel,
+.ligne-vente-recente span,
+.produits-vendus li .product,
+.produits-vendus li .price,
+.produits-vendus li .nom-produit,
+.produits-vendus li .prix-produit,
+table.mtable td,
+table.mtable th {
+  color: #cbd5e1 !important;
+}
+
+.info-article,
+.info-article span,
+.sale-line,
+.sale-line span,
+.ligne-fournisseur,
+.ligne-fournisseur span,
+.ligne-fournisseur i,
+.sale-row,
+.sale-total,
+.sale-total span,
+.sale-total strong,
+.sale-row strong,
+.sale-resume h4,
+.sale-resume p {
+  color: #e2e8f0 !important;
+}
+
+input,
+select,
+textarea,
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="month"],
+input[type="datetime-local"],
+input[type="search"],
+input[type="tel"],
+input[type="password"] {
+  background: #1e293b !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.search-box {
+  background: #1e293b !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.search-box input {
+  background: transparent !important;
+  border: none !important;
+  color: #f8fafc !important;
+}
+
+.search-box i {
+  color: #cbd5e1 !important;
+}
+
+select option,
+.sale-form select option,
+#mode_paiement option,
+#id_credit option {
+  background: #111827;
+  color: #f8fafc;
+}
+
+select option:checked {
+  background: #374151;
+  color: #ffffff;
+}
+
+table.mtable {
+  background: #111827;
+}
+
+table.mtable tr:nth-child(even) {
+  background: #162033;
+}
+
+table.mtable td,
+table.mtable th,
+.boxes .top-sales li {
+  border-color: #475569 !important;
+}
+
+.btn-dark,
+.boxes .mini-box .button a,
+.filter-bar button,
+.modal-actions button:not(.theme-btn),
+#btnPrint,
+.page-toolbar .btn-dark,
+.page-rapport form button,
+.page-categorie form button,
+.sale-add {
+  background: #16a34a !important;
+  border-color: #16a34a !important;
+  color: #ffffff !important;
+}
+
+.btn-dark:hover,
+.boxes .mini-box .button a:hover,
+.filter-bar button:hover,
+.modal-actions button:not(.theme-btn):hover,
+#btnPrint:hover,
+.page-toolbar .btn-dark:hover,
+.page-rapport form button:hover,
+.page-categorie form button:hover,
+.sale-add:hover {
+  background: #15803d !important;
+  border-color: #15803d !important;
+  color: #ffffff !important;
+}
+
+.btn-secondary {
+  background: #1e293b !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+}
+
+.card-btn,
+.payment-btn,
+table.mtable td a:not(.danger-action) {
+  background: #bbf7d0 !important;
+  border-color: #22c55e !important;
+  color: #14532d !important;
+}
+
+.card-btn:hover,
+.payment-btn:hover,
+table.mtable td a:not(.danger-action):hover,
+table.mtable td a:not(.danger-action):focus {
+  background: #86efac !important;
+  border-color: #16a34a !important;
+  color: #14532d !important;
+}
+
+.alert {
+  border-color: #475569;
+}
+
+.stock-ok {
+  background: #132a1f;
+  color: #86efac;
+  border: 1px solid #166534;
+}
+
+.alerte-stock {
+  background: #2a1318;
+  color: #fda4af;
+  border: 1px solid #7f1d1d;
+}
+
+.status-badge {
+  color: #065f46;
+}
+
+.credit-badge {
+  border: none;
+}
+
+.sale-row + .sale-row,
+.sale-total {
+  border-top: 1px solid #475569 !important;
+}
+
+.page-vente .bloc-resume:first-child .mini-box:nth-child(1),
+.page-vente .bloc-resume:first-child .mini-box:nth-child(2),
+.page-rapport .resume-rapport .mini-box {
+  background: #111827 !important;
+  border: 1px solid #475569 !important;
+}
+
+.theme-actions {
+  background: #1e293b;
+}
+
+.theme-btn {
+  color: #f8fafc;
+}
+
+.theme-btn:hover,
+.theme-btn.active {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.site-footer {
+  background: #111827;
+  color: #94a3b8;
+  border-top: 1px solid #475569;
+}
+
+.logo-img {
+  filter: brightness(0.95);
+}
